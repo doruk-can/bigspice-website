@@ -1,8 +1,8 @@
 # Big Spice Privacy Policy
 
-**Last updated: September 23, 2026**
+**Last updated: December 5, 2026**
 
-**Effective: September 23, 2026**
+**Effective: [NEW EFFECTIVE DATE]**
 
 > **The short version**
 >
@@ -74,6 +74,12 @@ The table shows each kind of data, where it comes from, why we use it and where 
 
 As with any internet service, every provider that the App connects to receives your IP address as part of the connection. Providers may use an IP address to estimate a general location, such as a country or a city. We do not collect your precise location.
 
+<a id="not-users"></a>
+**People who do not use the App.** This policy also covers two groups of people who may never use the App.
+
+- **Creators whose recipes we adapt.** Some recipes in the App's built-in library are our own versions of recipes that their creators shared publicly, for example on social media (Terms of Use section 9.8). With such a recipe, the App may show the creator's public name or account name, a link to their public post, and the creator's own picture of the dish. We take these from the public post. We use them to credit the creator and to point to the source. A creator can ask us to remove them at info@ryonlabs.com (Terms of Use section 9.9).
+- **People who write to us about content.** If you ask us to remove content, or send us a notice about your rights, we keep your name, your contact details, the content concerned and what you write. We use them to handle your request, to keep a record of the requests and notices we receive, and to establish, exercise or defend legal claims.
+
 <a id="on-your-device"></a>
 ## 3. What stays on your device
 
@@ -139,6 +145,7 @@ If the GDPR or the UK GDPR applies to you, we rely on the following legal bases.
 | To find and fix faults, and to understand how the App is used so that we can improve it | Device and diagnostic data, app usage data, account identifier | Our legitimate interest in a reliable App that works well |
 | To deliver notifications | Notification data | Your consent, which you give and withdraw in your device settings |
 | To answer your messages and requests | Messages you send us | Our legitimate interest in answering you and, for requests about your rights, our legal obligations |
+| To credit the creators of recipes we adapt, and to handle requests and notices about content (section 2, "People who do not use the App") | A creator's public name or account name, the link to their post and their picture of the dish. The name, contact details and message of a person who writes to us about content | Our legitimate interest in crediting creators, in pointing to the source, and in handling requests and claims about content |
 | To comply with the law, to keep the records the law requires, and to establish, exercise or defend legal claims | Any of the data above, as far as needed | Legal obligation, and our legitimate interest in protecting our rights |
 | To let you sign in, if we offer it and you choose to use it | Sign-in data | Performance of our contract with you |
 
@@ -197,7 +204,8 @@ We keep personal data only for as long as we need it for the purposes in this po
 | Technical logs, which include an account identifier and an IP address | For the standard log retention period of our hosting provider |
 | Device and diagnostic data, and app usage data | For the retention period set in our accounts with those providers. After that they are deleted or kept only in aggregated form |
 | Push token and platform | Until you sign out or your account is deleted |
-| Messages you send us | For as long as we need them to handle your request, and afterwards for as long as we need them for legal claims or legal obligations |
+| Messages you send us, including requests and notices about content | For as long as we need them to handle your request, and afterwards for as long as we need them for legal claims or legal obligations |
+| A creator's name, link and picture shown with an adapted recipe | For as long as the recipe is in the App, or until the creator asks us to remove them |
 
 When we no longer need personal data, we delete it or make it anonymous. You can ask us for more detail about how long we keep a specific kind of data.
 
@@ -252,7 +260,7 @@ No system is perfectly secure. We cannot guarantee the security of your data. Yo
 **11.5 If you live in Turkey (KVKK).** Ryon Labs LLC is the data controller under Law No. 6698 on the Protection of Personal Data ("KVKK").
 
 - **Purposes and legal grounds.** We process personal data for the purposes in sections 2 and 5. We rely on the legal grounds in Article 5 of the KVKK: processing that is necessary to form or perform a contract; our legal obligations; the establishment, exercise or protection of a right; and our legitimate interests, provided that your fundamental rights and freedoms are not harmed. Where the KVKK requires your explicit consent, we will ask for it.
-- **How we collect data.** We collect personal data by automated means through the App and our servers, from your app store and our subscription management provider, and from the messages you send us.
+- **How we collect data.** We collect personal data by automated means through the App and our servers, from your app store and our subscription management provider, from the messages you send us, and, for creators whose recipes we adapt, from the posts they shared publicly.
 - **Transfers.** We transfer personal data to the categories of recipient in section 6, in Turkey and abroad, for the purposes in this policy. A transfer inside Turkey follows Article 8 of the KVKK. A transfer abroad follows Article 9. Where the Personal Data Protection Board has not decided that the destination gives adequate protection, we transfer personal data abroad on the basis of a standard contract concluded with the recipient and notified to the Board, or of another appropriate safeguard that Article 9 recognizes. Where no such safeguard is available, we transfer only in the exceptional cases that Article 9 allows. You can ask us which basis applies to a given transfer at info@ryonlabs.com.
 - **Your rights.** Under Article 11 of the KVKK you have the right to: learn whether your personal data is processed; request information about the processing; learn the purpose of the processing and whether the data is used for that purpose; know the third parties, in Turkey or abroad, to whom your data is transferred; request the correction of incomplete or inaccurate data; request the deletion or destruction of your data under the conditions in Article 7; request that third parties to whom your data was transferred are told about a correction, deletion or destruction; object to a result against you that arises from analysis of your data solely by automated systems; and claim compensation if you suffer damage because of unlawful processing.
 - **How to apply.** Send your request in writing to our address, or by email to info@ryonlabs.com, with the information we need to identify you and your request. We will answer as soon as possible, and within 30 days at the latest. Requests are free. If answering a request causes an extra cost, we may charge the fee set by the Personal Data Protection Board. If we refuse your request, if you find our answer insufficient, or if we do not answer in time, you may complain to the Personal Data Protection Board within 30 days of learning of our answer, and in any case within 60 days of your request.

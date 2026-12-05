@@ -1,8 +1,8 @@
 # Big Spice Terms of Use
 
-**Last updated: September 21, 2026**
+**Last updated: December 5, 2026**
 
-**Effective: September 23, 2026**
+**Effective: [NEW EFFECTIVE DATE]**
 
 > **The short version**
 >
@@ -11,6 +11,7 @@
 > - Big Spice helps you cook. You are the cook. You are responsible for your kitchen, your food and the people you feed.
 > - Recipes, quantities, times, temperatures, allergen and diet information in the App can be wrong. This applies most of all to anything imported from a link, a video or a photo, and to anything produced by Ask the Chef. Always check before you cook and before you eat.
 > - Big Spice is not medical, nutritional, dietary or food-safety advice.
+> - Some recipes in the built-in library are our own versions of recipes that creators shared publicly. The original recipe, its pictures, the creator's name and their marks belong to their owners. Showing them does not mean that the creator endorses us, or that we endorse the creator. If content in the App is yours and you want it removed, write to info@ryonlabs.com. We remove it within 3 days (section 9.9).
 > - Timers, alarms, notifications and voice guidance are aids. They can fail. Never leave cooking unattended because of them.
 > - Pro is an auto-renewing subscription billed by your app store. AI Features, such as importing a recipe and Ask the Chef, are part of Pro. Cancel in your store account settings at least 24 hours before the renewal date. Deleting the App or your data does not cancel it. Refunds are handled by the store.
 > - **Pro is not unlimited, and nothing in Big Spice is sold as unlimited.** Fair usage limits apply to Pro features. A request counts toward them as soon as our servers accept it, even if it fails. We do not publish the numbers.
@@ -26,7 +27,7 @@
 6. [Fair usage limits](#fair-usage)
 7. [AI Features and their risks](#ai-features)
 8. [Food safety, allergens and health](#food-safety)
-9. [Imported Content and third-party content](#imported-content)
+9. [Imported Content, Adapted Recipes and third-party content](#imported-content)
 10. [Your Content](#your-content)
 11. [Acceptable use](#acceptable-use)
 12. [Intellectual property](#intellectual-property)
@@ -60,6 +61,7 @@
 - **"Usage allowance"** means the amount of a Pro feature that you can use before a fair usage limit stops it (section 6). The App may show a usage allowance as "credits".
 - **"AI Features"** means any feature of the App that uses automated systems, including artificial intelligence, to produce, read, convert or change content. Today this includes importing a recipe from a web link, a video link or a photo; Ask the Chef; recognizing ingredients from a photo; and any other feature that we describe as automated or AI-assisted.
 - **"Output"** means anything produced by an AI Feature, including recipes, recipe ideas, ingredient lists, steps, timers, translations and conversions.
+- **"Adapted Recipe"** means a recipe in the App's built-in library that we wrote in our own words, based on a recipe that someone else shared publicly, for example in a video on social media (section 9.8).
 - **"Imported Content"** means content that you bring into the App from a source outside it, such as a web page, a video, a photo or pasted text, and the recipe that the App produces from that source.
 - **"Your Content"** means anything you submit to or create in the App, including links, photos, text, questions, ingredient lists, preferences, notes and recipes you save or edit. It includes Imported Content to the extent that you hold rights in it.
 - **"Store"** means the app store you got the App from, such as Apple's App Store or, when the App is available there, Google Play.
@@ -211,7 +213,7 @@ Output may leave out a warning that the source contained. It may include an ingr
 **8.8 Emergencies.** The App is not a safety or emergency service. In an emergency, call your local emergency number.
 
 <a id="imported-content"></a>
-## 9. Imported Content and third-party content
+## 9. Imported Content, Adapted Recipes and third-party content
 
 **9.1 Import is a tool that you direct.** When you import, you ask us to fetch and process a source for you, so that you can keep a personal copy in a form the App can use. You choose what to import. We do not choose or review it.
 
@@ -232,9 +234,26 @@ Output may leave out a warning that the source contained. It may include an ingr
 
 **9.7 Blocking.** We may block a source, refuse an import, and stop new imports from a source, where we reasonably believe that it infringes someone's rights or is unlawful, or where a rights holder asks us to. A copy that is already on your device is outside our reach. If we tell you that a copy infringes someone's rights, you must delete it.
 
-**9.8 Notice for rights holders.** If you believe that content made available through the App infringes your rights, write to info@ryonlabs.com. Please include: (a) the work or right you say is infringed; (b) the content or source concerned, with its web address if it has one; (c) your name and contact details; (d) a statement that you believe in good faith that the use is not authorized by the rights holder, its agent or the law; (e) a statement that your notice is accurate and that you are the rights holder or are authorized to act for the rights holder; and (f) your physical or electronic signature. We will review the notice and take the action we consider appropriate. We do not monitor what people import, and we have no duty to do so. If we act on a notice, we will tell the person affected where we can. They may reply to us at the same address and explain why the content is lawful. We keep a record of the notices we receive. We may end the access of anyone who infringes repeatedly, or who is the subject of repeated valid notices.
+<a id="adapted-recipes"></a>
+**9.8 Recipes we adapt from creators.** Some recipes in the built-in library are Adapted Recipes. We add them ourselves. We choose a recipe that its creator shared publicly, and we write our own version of it in our own words.
 
-**9.9 Links.** The App may link to third-party websites, for example the source of an imported recipe. You visit them at your own risk and under their terms.
+- **The original belongs to its owners.** The original recipe, its pictures and videos, the creator's name and their marks belong to the creator or to their other owners. We do not claim them.
+- **Pictures.** Some Adapted Recipes show the creator's own picture of the dish. Others show a picture that we made.
+- **Credit.** Where we can, we name the source or link to it.
+- **No endorsement.** An Adapted Recipe does not mean that its creator endorses us or the App, is connected with us, or has checked our version. It does not mean that we endorse the creator.
+- **Check it like any other recipe.** Our version may differ from the original, and it can be wrong. Sections 8 and 16 apply to Adapted Recipes in the same way as to every other recipe in the App. Check before you cook and before you eat.
+
+<a id="removal-requests"></a>
+**9.9 Asking us to remove content.** If content shown in the App is yours, you can ask us to remove it. For example, you may be the creator of a recipe that we adapted, or you may own a picture that the App shows. Write to info@ryonlabs.com. Tell us which content it is and why it is yours, for example with a link to your original post. You do not need to send a formal notice under section 9.10 for this.
+
+**We remove the content from the App, or disable it, within 3 days after we receive a request that lets us find it.** If we cannot find the content from your request, we will ask you for what we need. We will tell you when it is done. Removing content on request does not mean that we accept that its use was unlawful.
+
+Imported Content is different. It is kept on the device of the user who imported it, and it is not shown to other users. We cannot reach a copy on a user's device (section 9.7). If you ask us about a source that users import from, we handle your request under section 9.7.
+
+<a id="rights-holder-notice"></a>
+**9.10 Notice for rights holders.** If you believe that content made available through the App infringes your rights, and you want us to treat your message as a formal claim, write to info@ryonlabs.com. Please include: (a) the work or right you say is infringed; (b) the content or source concerned, with its web address if it has one; (c) your name and contact details; (d) a statement that you believe in good faith that the use is not authorized by the rights holder, its agent or the law; (e) a statement that your notice is accurate and that you are the rights holder or are authorized to act for the rights holder; and (f) your physical or electronic signature. We will review the notice and take the action we consider appropriate. If the notice is about content that we show in the App, it is also a request under section 9.9, and the time limit in section 9.9 applies. We do not monitor what people import, and we have no duty to do so. If we act on a notice, we will tell the person affected where we can. They may reply to us at the same address and explain why the content is lawful. We keep a record of the notices we receive. We may end the access of anyone who infringes repeatedly, or who is the subject of repeated valid notices.
+
+**9.11 Links.** The App may link to third-party websites, for example the source of an imported recipe or of an Adapted Recipe. You visit them at your own risk and under their terms.
 
 <a id="your-content"></a>
 ## 10. Your Content
@@ -270,7 +289,7 @@ We may investigate suspected breaches and act on them, including under section 1
 <a id="intellectual-property"></a>
 ## 12. Intellectual property
 
-**12.1 What is ours.** The App and everything in it belong to us or to our licensors and are protected by intellectual property laws. This includes the software and the design; the built-in recipes as written, selected and arranged; the step drawings and animations; the dish images; the chef characters and their names, personalities, voices and lines; the audio and the text; and the "Big Spice" name, logo and look and feel.
+**12.1 What is ours.** The App and its content belong to us or to our licensors and are protected by intellectual property laws, except the third-party content described below. Ours includes the software and the design; the text of the built-in recipes as we wrote them, and the way we selected and arranged them; the step drawings and animations; the dish images that we made or that we license; the chef characters and their names, personalities, voices and lines; the audio and the text; and the "Big Spice" name, logo and look and feel. It does not include the original recipes, pictures, videos, names and marks of creators and other third parties, even where the App shows them or builds on them, for example in an Adapted Recipe (section 9.8). Those belong to their owners.
 
 **12.2 No other rights.** You get no rights in any of this except the license in section 3. You must not copy, publish, distribute, record, adapt or make derivative works from content in the App, except as the law allows for personal use. You must not use our name, logo or characters without our written permission.
 
