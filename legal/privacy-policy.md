@@ -1,8 +1,8 @@
 # Big Spice Privacy Policy
 
-**Last updated: December 5, 2026**
+**Last updated: December 6, 2026**
 
-**Effective: [NEW EFFECTIVE DATE]**
+**Effective: December 6, 2026**
 
 > **The short version**
 >
