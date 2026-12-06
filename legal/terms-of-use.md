@@ -1,8 +1,8 @@
 # Big Spice Terms of Use
 
-**Last updated: December 6, 2026**
+**Last updated: December 7, 2026**
 
-**Effective: December 6, 2026**
+**Effective: December 7, 2026**
 
 > **The short version**
 >
@@ -11,7 +11,7 @@
 > - Big Spice helps you cook. You are the cook. You are responsible for your kitchen, your food and the people you feed.
 > - Recipes, quantities, times, temperatures, allergen and diet information in the App can be wrong. This applies most of all to anything imported from a link, a video or a photo, and to anything produced by Ask the Chef. Always check before you cook and before you eat.
 > - Big Spice is not medical, nutritional, dietary or food-safety advice.
-> - Some recipes in the built-in library are our own versions of recipes that creators shared publicly. The original recipe, its pictures, the creator's name and their marks belong to their owners. Showing them does not mean that the creator endorses us, or that we endorse the creator. If content in the App is yours and you want it removed, write to info@ryonlabs.com. We remove it within 3 days (section 9.9).
+> - Some recipes in the built-in library are our own versions of recipes that creators shared publicly. The original recipe, its pictures, the creator's name and their marks belong to their owners. Showing them does not mean that the creator endorses us, or that we endorse the creator. If content in the App is yours and you want it removed, write to info@ryonlabs.com. We stop offering it in the App within 3 days (section 9.9).
 > - Timers, alarms, notifications and voice guidance are aids. They can fail. Never leave cooking unattended because of them.
 > - Pro is an auto-renewing subscription billed by your app store. AI Features, such as importing a recipe and Ask the Chef, are part of Pro. Cancel in your store account settings at least 24 hours before the renewal date. Deleting the App or your data does not cancel it. Refunds are handled by the store.
 > - **Pro is not unlimited, and nothing in Big Spice is sold as unlimited.** Fair usage limits apply to Pro features. A request counts toward them as soon as our servers accept it, even if it fails. We do not publish the numbers.
@@ -246,7 +246,9 @@ Output may leave out a warning that the source contained. It may include an ingr
 <a id="removal-requests"></a>
 **9.9 Asking us to remove content.** If content shown in the App is yours, you can ask us to remove it. For example, you may be the creator of a recipe that we adapted, or you may own a picture that the App shows. Write to info@ryonlabs.com. Tell us which content it is and why it is yours, for example with a link to your original post. You do not need to send a formal notice under section 9.10 for this.
 
-**We remove the content from the App, or disable it, within 3 days after we receive a request that lets us find it.** If we cannot find the content from your request, we will ask you for what we need. We will tell you when it is done. Removing content on request does not mean that we accept that its use was unlawful.
+**Within 3 days after we receive a request that lets us find the content, we stop offering it in the App.** Phones receive the change the next time the App connects to our servers. A copy that a user already saved on their device, for example by starring a recipe or adding it to a menu, stays on that device, and we cannot reach it. We keep a record of the removed content and its source, so that we can handle claims and do not add it again. If we cannot find the content from your request, we will ask you for what we need. We will tell you when it is done. Removing content on request does not mean that we accept that its use was unlawful.
+
+Do not send a request that you know is false. If a request turns out to be false, we may put the content back.
 
 Imported Content is different. It is kept on the device of the user who imported it, and it is not shown to other users. We cannot reach a copy on a user's device (section 9.7). If you ask us about a source that users import from, we handle your request under section 9.7.
 

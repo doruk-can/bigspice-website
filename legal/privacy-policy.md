@@ -1,8 +1,8 @@
 # Big Spice Privacy Policy
 
-**Last updated: December 6, 2026**
+**Last updated: December 7, 2026**
 
-**Effective: December 6, 2026**
+**Effective: December 7, 2026**
 
 > **The short version**
 >
@@ -65,20 +65,21 @@ The table shows each kind of data, where it comes from, why we use it and where 
 | **Cooking activity** | Cooking sessions, what you cooked and when, timers, your shopping list, and cooking statistics such as estimates of time or money saved | Your use of the App | To show your history and progress, and to let you continue a cooking session | On your device only. Your cooking history, statistics and shopping list are not stored on our servers |
 | **Purchase status** | The plan you bought, whether it is active, renewal and expiry dates, and identifiers of subscription events. **Never your card number or other payment details** | Your app store and our subscription management provider | To unlock Pro, to restore purchases and to prevent fraud | On our servers and with our subscription management provider, linked to your account identifier |
 | **Usage records for Pro features** | A count of the Pro actions you use, such as an import, with the date and an internal reference. Your usage allowance for each period is worked out from this count. The App does not show it as credits. These records do not contain what you submitted | Our servers | To apply fair usage limits and to prevent abuse | On our servers, linked to your account identifier |
-| **Security and abuse-prevention data** | Your IP address, short-lived counters of how often requests arrive from an account or an IP address, and technical logs of requests (time, size, outcome, account identifier and IP address) | The connection between your device and our servers | To protect the service, to stop abuse and to find faults | On our servers |
+| **Security and abuse-prevention data** | Your IP address, short-lived counters of how often requests arrive from an account or an IP address, technical logs of requests (time, size, outcome, account identifier and IP address), and a hashed form of each link you submit for import | The connection between your device and our servers | To protect the service, to stop abuse and to find faults | On our servers |
 | **Device and diagnostic data** | Technical details such as device model, operating system version, app version and language, and reports of crashes and errors, including samples of performance data | The App | To find and fix faults | With our crash-reporting provider, recorded against your account identifier. In this version it is not connected to your name or your email address |
 | **App usage data** | Events about how the App is used, such as finishing the first-run setup or choosing a chef character, recorded against your account identifier and a random analytics identifier. These events do not include what you type, the links or photos you submit, or the content of your recipes. We do not record your screen | The App | To understand how the App is used and to improve it | With our analytics provider. In this version it is not connected to your name or your email address |
 | **Notification data** | Cooking timers and alarms are scheduled on your device, and nothing is sent to us for them. Once notifications are allowed for the App on your device, the App also collects a push token and your platform (such as iOS). A push token lets us send notifications to your device. The App does not collect the name of your device | Your device | To deliver notifications that you have allowed | Timer notifications: on your device. Push token and platform: on our servers, linked to your account identifier. The push token is also held by push notification services |
 | **Sign-in data (optional, not available in this version)** | If we offer sign-in with an Apple or Google account and you choose to use it: your email address, the user identifier from the sign-in service and, if the service shares it, your name | The sign-in service you choose | To let you sign in and to connect your purchases and records to you | On our servers. Our analytics and crash-reporting providers would then also receive your email address, so that we can connect a fault to an account |
 | **Messages you send us** | Your email address and whatever you write to us | You | To answer you and to keep a record of your request | In our mailbox and support records |
 
-As with any internet service, every provider that the App connects to receives your IP address as part of the connection. Providers may use an IP address to estimate a general location, such as a country or a city. We do not collect your precise location.
+As with any internet service, every provider that the App connects to receives your IP address as part of the connection. Providers may use an IP address to estimate a general location, such as a country or a city. We do not collect your precise location. A recipe that you import from a web page keeps that page's own picture. The App loads the picture from that website each time it shows it, so that website receives your IP address.
 
 <a id="not-users"></a>
-**People who do not use the App.** This policy also covers two groups of people who may never use the App.
+**People who do not use the App.** This policy also covers three groups of people who may never use the App.
 
 - **Creators whose recipes we adapt.** Some recipes in the App's built-in library are our own versions of recipes that their creators shared publicly, for example on social media (Terms of Use section 9.8). With such a recipe, the App may show the creator's public name or account name, a link to their public post, and the creator's own picture of the dish. We take these from the public post. We use them to credit the creator and to point to the source. A creator can ask us to remove them at info@ryonlabs.com (Terms of Use section 9.9).
 - **People who write to us about content.** If you ask us to remove content, or send us a notice about your rights, we keep your name, your contact details, the content concerned and what you write. We use them to handle your request, to keep a record of the requests and notices we receive, and to establish, exercise or defend legal claims.
+- **Creators of recipes that users import.** When you import a video or a web page, the caption, description, transcript or page text can contain the creator's name or account name. Our servers and our AI and content-processing service providers process that text with the rest of the source to produce your recipe (section 4). We do not keep a profile of the creator. The link to the source, which can contain an account name, stays in your recipe on your device.
 
 <a id="on-your-device"></a>
 ## 3. What stays on your device
@@ -122,7 +123,7 @@ AI Features include importing a recipe from a web link, a video link or a photo;
 - We use what you submit only to produce the result you asked for, to apply fair usage limits and to keep the service secure.
 - We do not sell it.
 - We do not use it for advertising.
-- We do not keep it on our servers after your result has been produced. Our technical logs record details such as the size of a request and whether it succeeded, together with your account identifier and your IP address. They do not record the content itself.
+- We do not keep it on our servers after your result has been produced, except a hashed form of an imported link, which we delete after about a month. Our technical logs record details such as the size of a request and whether it succeeded, together with your account identifier and your IP address. They do not record the content itself.
 - We do not use it to train AI models of our own.
 
 Our AI and content-processing service providers handle what we send them under their terms with us. They may keep it for a period, for example for safety and abuse monitoring. You can ask us for more information at info@ryonlabs.com.
@@ -198,14 +199,14 @@ We keep personal data only for as long as we need it for the purposes in this po
 | Data | How long |
 |---|---|
 | Data on your device (section 3) | Until you delete it in the App, use "Delete my data", or delete the App. It is under your control, not ours |
-| Content you submit to AI Features | We do not keep it on our servers after your result has been produced. Our AI and content-processing service providers may keep it for a period under their own terms (section 4.3) |
+| Content you submit to AI Features | We do not keep it on our servers after your result has been produced, except a hashed form of an imported link, which we delete after about a month. Our AI and content-processing service providers may keep it for a period under their own terms (section 4.3) |
 | Account identifier, purchase status and usage records for Pro features | For as long as the account identifier is in use. After that, for as long as we need them to let you restore a purchase, to prevent abuse of fair usage limits, to keep the records the law requires, or to handle legal claims. Because an anonymous identifier gives us no way to tell when it has stopped being used, we may keep these records indefinitely. If you use "Delete my data", section 11.3 says what is erased and what is kept |
 | Short-lived request counters, which may include an IP address | Cleared automatically on a rolling basis, shortly after the time window they measure has passed |
 | Technical logs, which include an account identifier and an IP address | For the standard log retention period of our hosting provider |
 | Device and diagnostic data, and app usage data | For the retention period set in our accounts with those providers. After that they are deleted or kept only in aggregated form |
 | Push token and platform | Until you sign out or your account is deleted |
 | Messages you send us, including requests and notices about content | For as long as we need them to handle your request, and afterwards for as long as we need them for legal claims or legal obligations |
-| A creator's name, link and picture shown with an adapted recipe | For as long as the recipe is in the App, or until the creator asks us to remove them |
+| A creator's name, link and picture shown with an adapted recipe | For as long as the recipe is in the App. After a removal, we keep a record of what we removed and its source for as long as we need it for legal claims |
 
 When we no longer need personal data, we delete it or make it anonymous. You can ask us for more detail about how long we keep a specific kind of data.
 
